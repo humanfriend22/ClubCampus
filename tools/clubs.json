@@ -1,0 +1,1992 @@
+[
+    {
+        "id": null,
+        "name": "3D Printing and Animation Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 5,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "N-108"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Pranav Vinod"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Acts of Random Kindness Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 3,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "F-201"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Khang Fung"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Aerospace Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 5,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "F-305"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Sohail Kazi"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Afghan Student Association",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 2,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "L-211"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Sahara Salemi"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Animation Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 3,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "N-108"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Tina Lin"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Archery Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 4,
+                "weeks": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                ],
+                "location": "L-204"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Eujin Michelle Low"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Art Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 4,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "N-101"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Emaan Qayyum",
+            "Ryan Cho"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Asian Student Assocation",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 5,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "M-204"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Phoebe Yee",
+            "Yena Lee"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "AstroGaels",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 3,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "F-304"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Suraj R Kudrikar"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Bring Change to Mind (BC2M)",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 2,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "J-103"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Yashita Vijay"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Best Buddies",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 4,
+                "weeks": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                ],
+                "location": "K-105"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Lexi Esquivel"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "California Scholarship Federation (CSF)",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 6,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "Sports Complex"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "CJ Galang"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Cantonese Student Association",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 6,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "M-102"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Audrey Tang"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "CodeHers",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 6,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "F-307"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Alicia Wang",
+            "Danica Truong"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Data Science Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 6,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "L-112"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Ryan Lee"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "DHS 4 The Athletes",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 6,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "Weight Room"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Tarun Tiwari"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "DHS Adopt a Family",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 4,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "J-210"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Aanya Srivastava"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "DHS Avani",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 6,
+                "weeks": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                ],
+                "location": "M-210"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Rithika Lakshmi"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "DHS Biology Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 4,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "J-105"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Brianna Huang"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "DHS ChangeMakers",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 4,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "L- 108"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Hasini Shivakumar"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "DHS Friends of Children with Special Needs (FCSN)",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 2,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "L-102"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Joshua Wu"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "DHS Game Development Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 5,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "N-108"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Pranav Peethani"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "DHS Lego Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 6,
+                "weeks": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                ],
+                "location": "J-210"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Jack Zhou"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "DHS Math Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 4,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "J-208"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Sophia Henningsen"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "DHS Photography Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 3,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "K-204"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Lucas Farmer"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "DHS Poetry",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 5,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "M-203"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Prisha Viswanadha"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "DHS Psychology Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 3,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "L-103"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Radhika Mathur",
+            "Brianna Huang"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "DHS Quantum Computing Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 4,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "K-104"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Anay Chokhani"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "DHS Spikeball Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 3,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "L-212"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Alivia Farmer"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "DHS Technical Theater Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 2,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "PAC Lobby"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Rachana Paladugu",
+            "Caitlyn Wong"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "DHS Women in STEM",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 5,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "L-112"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Mahi Dalal"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Drama Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 6,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "C-116"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Rishan Sathiyaa"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Dublin Afsana",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 2,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "K-203"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Aadhya Bogadi"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Dublin Badminton Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 6,
+                "weeks": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                ],
+                "location": "Old Gym"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Kristie Leung"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Dublin Computer Science Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 3,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "L-110"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Kaushik Chadolu"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Dublin DECA",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 6,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "F-206"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Ekam Dhot"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Dublin High Mock Trial",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 4,
+                "weeks": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                ],
+                "location": "J-108"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Harveer Saini"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Dublin High School Speech & Debate",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 4,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "M-202"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Harveer Saini"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Dublin High School Two Birds Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 5,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "L-101"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Manlika Pal"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Dublin Interact",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 3,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "N-107"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Siqi Li"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Dublin Living Outside",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 2,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "J-202"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Kartheeka Namburu"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Dublin MEDLIFE",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 2,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "J-203"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Avantika Raavi",
+            "Shruthi Valliappan"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Dublin UNICEF",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 3,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "M-111"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Aadhya Bogadi"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Dungeons and Dragons Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 4,
+                "weeks": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                ],
+                "location": "J-205"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Cameron Genest"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Economics and Technology Society",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 3,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "J-101"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Jaanya Gupta",
+            "Bea Rarangol"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Engineering Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 2,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "F-103"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Temuulen Burrows"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "FCCLA",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 4,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "H-07"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Amy Moreno-Luna"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Filipino American Student Union (FASU)",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 3,
+                "weeks": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                ],
+                "location": "K-202"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Kheandra Suarez"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Filmmaker's Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 6,
+                "weeks": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                ],
+                "location": "C-121"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Christian Campbell"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Financial Literacy Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 3,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "J-107"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Veera Desale"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "French Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 6,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "M-101"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Anishka Vora"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Friends in Serving Him (FISH) Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 4,
+                "weeks": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                ],
+                "location": "K-111"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Jayden Lee"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Gender Sexuality Alliance",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 5,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "C-120"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Emaan Qayyum"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Generation Code",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 6,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "F-105"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Veer Gill",
+            "Jayden Lee"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Girls Who Code",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 4,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "K-108"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Alicia Wang"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Girls4Sports",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 6,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "M-104"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Shreeya Rao Lalam",
+            "Arshia Singh"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Heartfelt Connections Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 5,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "J-104"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Chenxi (Michelle) Dou"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "HOSA",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 5,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "F-208 or F-305"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Charlotte Ho"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Improv Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 6,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "C-116"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Rishan Sathiyaa"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Indian Student Association",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 3,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "M-202"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Prisha Ayachit"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Key Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 5,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "L-213"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Nidzenrah “Calyx” Pacio"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Kindness Bracelets Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 3,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "K-109"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Lucy Lagrone"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Latinos Unidos",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 3,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "M-104"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Vanessa Torrano"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Music Matters",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 2,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "C-119"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Yena Lee"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Muslim Student Association",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 5,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "L-206"
+            },
+            {
+                "day": 6,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "L-206"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Minaal Mokarim"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "NAMI (National Alliance against Mental Illness)",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 6,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "L-206"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Tanush Gaur"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "National Honor Society",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 5,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "Library and L-204"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Cynthia Lin"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "National Honor Society for Dance Arts",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 3,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "E-3"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Mia Starczewski"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "NeuroNexus",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 3,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "M-102"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Sofia Kukricar",
+            "Viviana Andrade"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "National Youth Leadership Association (NYLA)",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 6,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "M-101"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Siddh Rajrishi"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Physics Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 4,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "M-103"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Moon Liu"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Poverty Patch-Up",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 5,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "L-208"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Shivani Ramanathan"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Psychology's Stage",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 2,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "Library"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Sristi (Cesi) Malhotra"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Red Cross Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 3,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "L-209"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Krista Chen"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Rubik's Cube Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 6,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "L-111"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Adhi Jeyappragash"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Students 4 Tutors (S4T)",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 3,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "J-209"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Jihu Kim"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Science Olympiad Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 2,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "K-207"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Kylie Wong"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Slavic Culture Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 6,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "J-208"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Sofiia Predchenko"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Sociedad Honoraria Hispánica",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 4,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "M-104"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Haziq Ahmed"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Stemprenuer Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 6,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "K-104"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Riya",
+            "Kelly",
+            "Madi"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Student Climate Corps",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 2,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "K-207"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Tarun Rajesh"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Student Health Advocates for a Positive Environment (SHAPE)",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 5,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "F-305"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Kylene Wong"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Swab4Dublin",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 3,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "J-207"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Anoushka Malhotra"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "SWENext (Society of Women Engineers)",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 4,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "F-101"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Kopal Tare",
+            "Shrinidhi Rudrashetty"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Swift-as-lit",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 3,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "M-203"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Zaynab Mohammed"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Taekwondo Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 4,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "L-205"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Daniel Ibarria",
+            "Aidan Ng"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Taiwanese Student Association",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 5,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "L-109"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Austin Lu"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "The Black Student Union",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 6,
+                "weeks": [
+                    2,
+                    4
+                ],
+                "location": "M-213"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Haili Smith",
+            "Sitara Spivey"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "The Finance Circle",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 5,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "L-211"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Jadon Rybak"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "The Her Mind Project",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 2,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "M-201"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Anika Panicker",
+            "Baani Gupta"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Trading Card Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 4,
+                "weeks": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                ],
+                "location": "J-205"
+            },
+            {
+                "day": 6,
+                "weeks": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                ],
+                "location": "J-205"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Cameron Genest"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Tri-M Music Honors Society",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 5,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "C-119"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Trisha Bhattacharya",
+            "Cathy Chen"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "TUPE (Tobacco Usage Peer Educators)",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 3,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "H-6"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Hasini Dontula"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Voices For Alzheimer’s",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 2,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "L-205"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Ekagra Dwivedi"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Writers' Club",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 2,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "L-208"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Aryan Panigrahi",
+            "Ashton Lu"
+        ],
+        "members": []
+    },
+    {
+        "id": null,
+        "name": "Young Innovators",
+        "description": "",
+        "recurringMeetings": [
+            {
+                "day": 3,
+                "weeks": [
+                    1,
+                    3
+                ],
+                "location": "H-7"
+            }
+        ],
+        "singularMeetings": [],
+        "presidents": [
+            "Susmita Vissapragada"
+        ],
+        "members": []
+    }
+]

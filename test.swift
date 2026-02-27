@@ -1,0 +1,135 @@
+//
+//  HomeView.swift
+//  ClubCampus
+//
+//  Created by Saketh C on 1/19/26.
+//
+import SwiftUI
+import FirebaseAuth
+
+// MARK: - Models
+struct UnifiedMeeting: Identifiable {
+    let id = UUID()
+    let clubId: String
+    let clubName: String
+    let meetingTitle: String
+    let date: Date
+    let location: String
+}
+
+// MARK: - Home View
+struct HomeView: View {
+    @EnvironmentObject var dataManager: DataManager
+    
+    // Updated to use your specific user document filter logic
+    var favoriteClubs: [Club] {
+        // 1. Use the published user object from DataManager
+        guard let uid = dataManager.auth.user?.uid,
+              let userDoc = dataManager.users[uid] else { return [] }
+        
+        // 2. Filter the published clubs array
+        return dataManager.clubs.filter { club in
+            userDoc.favorites.contains(club.id ?? "")
+        }
+    }
+
+    var body: some View {
+        NavigationStack {
+            Group {
+                SectionView(title: "My Clubs", systemImage: "person.fill") {
+                    List(favoriteClubs, id: \.id) { club in
+                        NavigationLink(club.name, value: club.id)
+                    }
+                    .navigationTitle("Clubs")
+                    .navigationDestination(for: String.self) { selectedId in
+                        ClubView(clubId: selectedId)
+                    }
+                }
+                
+                SectionView(title: "Upcoming", systemImage: "calendar") {
+                    let meetings = getSortedUpcoming(for: favoriteClubs)
+                    
+                    if meetings.isEmpty {
+                        emptyStateCard(message: "No meetings scheduled for your clubs this week.")
+                    } else {
+                        VStack(spacing: 12) {
+                            ForEach(meetings) { meeting in
+                                NavigationLink (destination: ClubView(clubId: meeting.clubId)) {
+                                    HStack {
+                                        VStack(alignment: .leading, spacing: 2) {
+                                            Text(meeting.clubName)
+                                                .font(.headline)
+                                            Text(meeting.meetingTitle)
+                                                .font(.subheadline)
+                                                .foregroundColor(.secondary)
+                                            Text(meeting.date.formatted(date: .abbreviated, time: .shortened))
+                                                .font(.caption2)
+                                                .foregroundColor(.blue)
+                                        }
+                                        Spacer()
+                                        Text(meeting.location)
+                                            .font(.caption)
+                                            .foregroundColor(.secondary)
+                                    }
+                                    .padding()
+                                    .background(Color(.secondarySystemBackground))
+                                    .cornerRadius(12)
+                                }
+                                .buttonStyle(PlainButtonStyle())
+                            }
+                        }
+                    }
+                }
+            }
+            .padding()
+            .navigationTitle("Home")
+        }
+    }
+    
+    // MARK: - Logic Helpers
+    
+    private func getSortedUpcoming(for favoriteClubs: [Club]) -> [UnifiedMeeting] {
+        var allMeetings: [UnifiedMeeting] = []
+        let now = Date()
+        let oneWeekFromNow = Calendar.current.date(byAdding: .day, value: 7, to: now) ?? now
+
+        for club in favoriteClubs {
+            // Add Singular Events
+            for event in club.singularMeetings where event.date >= now {
+                allMeetings.append(UnifiedMeeting(
+                    clubId: club.id!,
+                    clubName: club.name,
+                    meetingTitle: event.title,
+                    date: event.date,
+                    location: event.location
+                ))
+            }
+
+            // Add Next Occurrence of Recurring Meetings
+            for meeting in club.recurringMeetings {
+                if let nextDate = meeting.nextDate, nextDate <= oneWeekFromNow {
+                    allMeetings.append(UnifiedMeeting(
+                        clubId: club.id!,
+                        clubName: club.name,
+                        meetingTitle: "Weekly Meeting",
+                        date: nextDate,
+                        location: meeting.location
+                    ))
+                }
+            }
+        }
+        return allMeetings.sorted { $0.date < $1.date }
+    }
+
+    private func emptyStateCard(message: String) -> some View {
+        VStack(alignment: .leading) {
+            Text(message)
+                .font(.subheadline)
+                .foregroundColor(.secondary)
+        }
+        .padding()
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(Color(.secondarySystemBackground))
+        .cornerRadius(12)
+    }
+}
